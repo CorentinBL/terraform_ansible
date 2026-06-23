@@ -1,0 +1,110 @@
+# =====================================
+# Terraform
+# =====================================
+
+.terraform/
+.terraform.lock.hcl
+
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variables sensibles
+*.tfvars
+*.tfvars.json
+
+# Plans Terraform
+*.tfplan
+plan.out
+
+# =====================================
+# Ansible
+# =====================================
+
+*.retry
+ansible.log
+
+# Inventaires locaux
+inventory.ini
+hosts.ini
+
+
+
+# Vault
+*.vault
+vault_pass.txt
+
+# =====================================
+# SSH / AWS
+# =====================================
+
+*.pem
+*.ppk
+id_rsa
+id_rsa.pub
+authorized_keys
+
+# AWS credentials
+.aws/
+
+# =====================================
+# SSL / HTTPS
+# =====================================
+
+*.crt
+*.key
+*.csr
+*.p12
+*.pem
+
+certs/
+
+# =====================================
+# Docker
+# =====================================
+
+docker-compose.override.yml
+
+# Données du registre local
+registry-data/
+
+# =====================================
+# IDE / OS
+# =====================================
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Logs
+# =====================================
+
+*.log
+
+# =====================================
+# Python (si utilisation d'Ansible localement)
+# =====================================
+
+__pycache__/
+*.pyc
+venv/
+.env
+.venv/
+
+# =====================================
+# Archives / sauvegardes
+# =====================================
+
+*.zip
+*.tar
+*.gz
+*.bak
